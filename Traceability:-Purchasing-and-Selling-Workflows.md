@@ -6,4 +6,4 @@ Purchasing Agents (called Pisteurs) do buy and collect cocoa from farmers (each 
 The agent's deliveries are stocked First In First Out (FIFO) at the Caboz warehouse, ready for sale.
 ## Selling Traceability
 # Purchasing Workflow
-1. The purchasing agent starts a collection tour and visits farmers. He weighs and collects the harvest from the farmer and either creates a paper receipt or enters the lot quantity and the farmer relation into the Caboz Purchasing Mobile App.
+1. The purchasing agent starts a collection tour and visits farmers. He weighs and collects the harvest from the farmer and either creates a paper receipt or enters the lot quantity and the farmer relation into the Caboz Purchasing Mobile App. When his tour is finished or the truck is fully loaded, he heads to the Caboz Warehouse and unloads. Furtheron we focus on the paper-based workflow, the specifics of the workflow based on the Caboz Purchasing App is described here: [Caboz Purchasing App](https://github.com/twanda/vertical-agriculture/wiki/Mobile-App-for-Purchasing-Agents).
