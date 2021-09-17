@@ -3,6 +3,7 @@
 ## Purchasing Traceability
 Purchasing Agents (called Pisteurs) do buy and collect cocoa from farmers (each farmer is assigned to a vendor stock location) based on purchasing agreements. Purchasing agreements define a total quantity to be delivered over a certain period and provide an upfront payment with some discount to the agent. The agreement is fulfilled with multiple deliveries. A delivery is a truckload collected from multiple farmers which will be delivered and unloaded at a particular Caboz Warehouse. Such a delivery contains a traceable lot from each of the farmers visited, weighed at the farm. Each lot has a unique lot number created by an automated sequence. Each delivery (truck load) will be weighed at the Caboz warehouse. The difference between the truck (delivery) weight and the sum of the single lot weights (weighed at the farm) is proportionally adjusted either by adding proportional surplus receipts per lot or by returning lacking weights per lot back to the farmer.
 
-The agent's deliveries are stocked First In First Out at the Caboz warehouse, ready for sale.
+The agent's deliveries are stocked First In First Out (FIFO) at the Caboz warehouse, ready for sale.
 ## Selling Traceability
 # Purchasing Workflow
+1. The purchasing agent starts a collection tour and visits farmers. He weighs and collects the harvest from the farmer and either creates a paper receipt or enters the lot quantity and the farmer relation into the Caboz Purchasing Mobile App.
