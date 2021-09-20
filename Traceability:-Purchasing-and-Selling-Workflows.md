@@ -47,3 +47,11 @@ file:///home/ermin/Documents/twanda/twanda/02_MarketingSales/Customers/Caboz/Wor
 
 # Internal Transfer from Caboz Warehouse to Harbor
 On request, internal transfers from the Caboz warehouse to the Output location at the harbor have to be posted manually. This is a push operation created by using the operation type "Pick".
+
+![InternalInventoryTransfer](https://user-images.githubusercontent.com/1814941/133956174-a86fcf5c-ceed-4e80-ab62-09c3b71572eb.png)
+
+![InventoryTransferFromStockToHarbor](https://user-images.githubusercontent.com/1814941/133956179-e49f3894-1084-4c0d-b0a8-119c14d5591d.png)
+
+![MarkTransferToBeDone](https://user-images.githubusercontent.com/1814941/133956180-3c1ce897-1def-418e-859a-ce0d1f26923d.png)
+
+![TransferCheckAvailability](https://user-images.githubusercontent.com/1814941/133956186-2195cdbf-ae8d-4046-91cd-a4f899058342.png)
