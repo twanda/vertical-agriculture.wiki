@@ -1,5 +1,12 @@
 # Scope of document
 # Business description
+## General Remarks regarding the system
+1. External Documents (Purchase Orders, Sales Orders) must be confirmed to be ready for business transactions. Once confirmed, they can not be simply deleted. External documents do create corresponding stock moves automatically.
+1. Internal Transfers (stock moves between different locations) must always follow the steps:
+- Save
+- Check Availability
+- Validate
+
 ## Purchasing Traceability
 Purchasing Agents (called Pisteurs) do buy and collect cocoa from farmers (each farmer is assigned to a vendor stock location) based on purchasing agreements. Purchasing agreements define a total quantity to be delivered over a certain period and provide an upfront payment with some discount to the agent. The agreement is fulfilled with multiple deliveries. A delivery is a truckload collected from multiple farmers which will be delivered and unloaded at a particular Caboz Warehouse. Such a delivery contains a traceable lot from each of the farmers visited, weighed at the farm. Each lot has a unique lot number created by an automated sequence. Each delivery (truck load) will be weighed at the Caboz warehouse. The difference between the truck (delivery) weight and the sum of the single lot weights (weighed at the farm) is proportionally adjusted either by adding proportional surplus receipts per lot or by returning lacking weights per lot back to the farmer.
 
