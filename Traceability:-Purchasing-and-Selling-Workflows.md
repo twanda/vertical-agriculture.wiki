@@ -11,39 +11,39 @@ The agent's deliveries are stocked First In First Out (FIFO) at the Caboz wareho
 
 1. Create Purchase Order
 
-/file:///home/ermin/Documents/twanda/twanda/02_MarketingSales/Customers/Caboz/WorkflowScreenshots/PurchaseOrderPisteurArticles.png
+![PurchaseOrderPisteurArticles](https://user-images.githubusercontent.com/1814941/133955619-7e871b34-9b83-495a-9d91-69e5a2c550f9.png)
 
-file:///home/ermin/Documents/twanda/twanda/02_MarketingSales/Customers/Caboz/WorkflowScreenshots/PurchaseOrderPisteurAutres.png
+![PurchaseOrderPisteurAutres](https://user-images.githubusercontent.com/1814941/133955620-d30f5af2-c0af-4a52-8cd8-6a4d0a4fec9e.png)
 
-file:///home/ermin/Documents/twanda/twanda/02_MarketingSales/Customers/Caboz/WorkflowScreenshots/OperationTypeReceipt.png
+![OperationTypeReceipt](https://user-images.githubusercontent.com/1814941/133955623-c40580c0-b8bf-4611-8cdf-3710b6737533.png)
 
-file:///home/ermin/Documents/twanda/twanda/02_MarketingSales/Customers/Caboz/WorkflowScreenshots/PurchaseOrderPisteur.png
+![PurchaseOrderReadyForReceipt](https://user-images.githubusercontent.com/1814941/133955626-45f251aa-82cc-4970-bc01-d5ce9596311b.png)
 
 1. Create Partial Receipts
 
 A purchase order will be fulfilled by multiple (partial) receipts created using back orders after the first initial receipt. Each receipt is a truck load of lots collected at the farms of the collection tour. Lots are weighed at the farm's site and the true weight might be different to the gauged scales at the Caboz warehouses. For this purpose a weight correction can be made after posting the receipt. The correction will be applied proportionally to all lots in the receipt.
+The system creates the first receipts from the purchase order automatically and we have to adapt it.
+
+![FirstPartialReceipt](https://user-images.githubusercontent.com/1814941/133955629-057f7080-1328-422b-a398-8901a9f77a3a.png)
 
 
-file:///home/ermin/Documents/twanda/twanda/02_MarketingSales/Customers/Caboz/WorkflowScreenshots/PartialReceipt.png
+![AdaptingPartialReceipt1](https://user-images.githubusercontent.com/1814941/133955631-b896165b-35e0-453b-aa6d-aed6429347e8.png)
 
 
-file:///home/ermin/Documents/twanda/twanda/02_MarketingSales/Customers/Caboz/WorkflowScreenshots/AdaptingPartialReceipt1.png
+![AdaptingPartialReceipt2](https://user-images.githubusercontent.com/1814941/133955635-93b69fb5-eae9-489a-a060-38f183f8a000.png)
+
+![CreateBackorder](https://user-images.githubusercontent.com/1814941/133955636-a015cb92-6ff1-45d2-8193-2b653372df2f.png)
 
 
-file:///home/ermin/Documents/twanda/twanda/02_MarketingSales/Customers/Caboz/WorkflowScreenshots/AdaptingPartialReceipt2.png
+![ReceiptReadyForWeightCorrection](https://user-images.githubusercontent.com/1814941/133955640-6cd42b04-3600-4fd0-bae1-33da710742f4.png)
 
-file:///home/ermin/Documents/twanda/twanda/02_MarketingSales/Customers/Caboz/WorkflowScreenshots/CreateBackorder.png
+![WeightCorrectionDeliveryCreated](https://user-images.githubusercontent.com/1814941/133955643-0a903a95-1345-47fa-bf93-bf9d20be8f68.png)
 
+![WeightCorrectionDetails](https://user-images.githubusercontent.com/1814941/133955649-3e110596-ed68-4490-9f89-dfb59128f882.png)
 
-file:///home/ermin/Documents/twanda/twanda/02_MarketingSales/Customers/Caboz/WorkflowScreenshots/FinishedReceipt.png
+![WeightCorrectionCheckAvailability](https://user-images.githubusercontent.com/1814941/133955655-3b274da3-080a-4b03-bb08-0b51d4fb7a6c.png)
 
-file:///home/ermin/Documents/twanda/twanda/02_MarketingSales/Customers/Caboz/WorkflowScreenshots/WeightCorrectionDelivery.png
-
-file:///home/ermin/Documents/twanda/twanda/02_MarketingSales/Customers/Caboz/WorkflowScreenshots/WeightCorrectionDetails.png
-
-file:///home/ermin/Documents/twanda/twanda/02_MarketingSales/Customers/Caboz/WorkflowScreenshots/WeightCorrectionCheckAvailability.png
-
-file:///home/ermin/Documents/twanda/twanda/02_MarketingSales/Customers/Caboz/WorkflowScreenshots/WeightCorrectionValidation.png
+![WeightCorrectionValidation](https://user-images.githubusercontent.com/1814941/133955661-2ce982dd-2a88-465c-970d-e0fe9a7b9c3a.png)
 
 # Internal Transfer from Caboz Warehouse to Harbor
 On request, internal transfers from the Caboz warehouse to the Output location at the harbor have to be posted manually. This is a push operation created by using the operation type "Pick".
