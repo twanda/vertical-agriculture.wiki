@@ -45,4 +45,5 @@ file:///home/ermin/Documents/twanda/twanda/02_MarketingSales/Customers/Caboz/Wor
 
 file:///home/ermin/Documents/twanda/twanda/02_MarketingSales/Customers/Caboz/WorkflowScreenshots/WeightCorrectionValidation.png
 
-
+# Internal Transfer from Caboz Warehouse to Harbor
+On request, internal transfers from the Caboz warehouse to the Output location at the harbor have to be posted manually. This is a push operation created by using the operation type "Pick".
