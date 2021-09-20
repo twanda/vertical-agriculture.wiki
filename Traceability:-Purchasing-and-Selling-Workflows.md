@@ -10,7 +10,7 @@ The agent's deliveries are stocked First In First Out (FIFO) at the Caboz wareho
 
 1. Create Purchase Order
 
-file:///home/ermin/Documents/twanda/twanda/02_MarketingSales/Customers/Caboz/WorkflowScreenshots/PurchaseOrderPisteurArticles.png
+/file:///home/ermin/Documents/twanda/twanda/02_MarketingSales/Customers/Caboz/WorkflowScreenshots/PurchaseOrderPisteurArticles.png
 
 file:///home/ermin/Documents/twanda/twanda/02_MarketingSales/Customers/Caboz/WorkflowScreenshots/PurchaseOrderPisteurAutres.png
 
