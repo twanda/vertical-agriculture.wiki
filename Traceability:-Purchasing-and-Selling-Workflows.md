@@ -4,6 +4,7 @@
 Purchasing Agents (called Pisteurs) do buy and collect cocoa from farmers (each farmer is assigned to a vendor stock location) based on purchasing agreements. Purchasing agreements define a total quantity to be delivered over a certain period and provide an upfront payment with some discount to the agent. The agreement is fulfilled with multiple deliveries. A delivery is a truckload collected from multiple farmers which will be delivered and unloaded at a particular Caboz Warehouse. Such a delivery contains a traceable lot from each of the farmers visited, weighed at the farm. Each lot has a unique lot number created by an automated sequence. Each delivery (truck load) will be weighed at the Caboz warehouse. The difference between the truck (delivery) weight and the sum of the single lot weights (weighed at the farm) is proportionally adjusted either by adding proportional surplus receipts per lot or by returning lacking weights per lot back to the farmer.
 
 The agent's deliveries are stocked First In First Out (FIFO) at the Caboz warehouse, ready for sale.
+## Internal Transfer from Caboz Warehouse (Location Stock) to the Harbor (Location Output)
 ## Selling Traceability
 # Purchasing Workflow
 1. The purchasing agent starts a collection tour and visits farmers. He weighs and collects the harvest from the farmer and either creates a paper receipt or enters the lot quantity and the farmer relation into the Caboz Purchasing Mobile App. When his tour is finished or the truck is fully loaded, he heads to the Caboz Warehouse and unloads. Furtheron we focus on the paper-based workflow, the specifics of the workflow based on the Caboz Purchasing App is described here: [Caboz Purchasing App](https://github.com/twanda/vertical-agriculture/wiki/Mobile-App-for-Purchasing-Agents).
@@ -43,3 +44,5 @@ file:///home/ermin/Documents/twanda/twanda/02_MarketingSales/Customers/Caboz/Wor
 file:///home/ermin/Documents/twanda/twanda/02_MarketingSales/Customers/Caboz/WorkflowScreenshots/WeightCorrectionCheckAvailability.png
 
 file:///home/ermin/Documents/twanda/twanda/02_MarketingSales/Customers/Caboz/WorkflowScreenshots/WeightCorrectionValidation.png
+
+
