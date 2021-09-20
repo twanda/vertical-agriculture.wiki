@@ -1,7 +1,7 @@
 # Scope of document
 # Business description
 ## General Remarks regarding the system
-1. External Documents (Purchase Orders, Sales Orders) must be confirmed to be ready for business transactions. Once confirmed, they can not be simply deleted. External documents do create corresponding stock moves automatically.
+1. External Documents (Purchase Orders, Sales Orders) must be confirmed to be ready for business transactions. Once confirmed, they can not be simply deleted. External documents do create corresponding stock moves automatically. Depending on the business needs and workflow, the automatically created moves have to be adapted.
 1. Internal Transfers (stock moves between different locations) must always follow the steps:
 - Save
 - Check Availability
