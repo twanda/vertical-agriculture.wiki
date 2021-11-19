@@ -1,6 +1,6 @@
 # User Story
 
-During the harvesting seasons the purchasing agents are collecting the crop from the farmers and deliver it to the warehouses of Caboz. Such a tour starts with an empty truck and ends, then the truck is unloaded at the Caboz warehouse. Such a truck load constitutes a purchase receipt. This is done the following way:
+During the harvesting seasons the purchasing agents are collecting the crop from the farmers and deliver it to the warehouses of Caboz based on open purchase orders. Such a tour starts with an empty truck and ends, then the truck is unloaded at the Caboz warehouse. Such a truck load constitutes a purchase receipt. This is done the following way:
 
 1. The purchasing agent starts a tour with an empty truck and drives to the first farmer.
 2. The purchasing agent collects the crop from the farmer and records a lot by assigning the farmer and the quantity (question: how to handle automatic sequence numbering for lots?)
